@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Secrets / config locale
+.env
+.env.*
+!.env.example
+
+# Artefacts IA — inclus volontairement dans le repo (modèles entraînés +
+# dataset synthétique) pour qu'un clone frais ait tout sans relancer
+# generer_dataset_entrainement.py / entrainer_modele.py
+
+# Clés PKI d'ancrage d'audit — jamais committées
+backend/securite/artifacts/
+
+# Node / dashboard
+node_modules/
+dist/
+build/
+
+# Postgres data (docker volume monté en bind si applicable)
+pgdata/
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+
+# État local d'outils IA (jamais du code projet)
+.claude/
+.playwright-mcp/

@@ -1,0 +1,249 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   Smart Factory — Design tokens
+   Console de supervision industrielle.
+
+   NEUTRES — graphite, pas bleu nuit. Un site industriel est fait
+   d'acier, de béton et de fonte : des gris neutres, légèrement
+   chauds. Les neutres bleu-marine saturés donnent l'aspect « écran
+   de science-fiction » qui trahit une interface décorative plutôt
+   qu'un poste d'exploitation.
+
+   ACCENT — bleu de signalisation, pas cyan néon. La norme ISO 3864
+   attribue une couleur à chaque intention : rouge = danger,
+   jaune/ambre = avertissement, vert = état sûr, BLEU = action
+   obligatoire. L'accent porte les boutons, la navigation active et
+   le focus : c'est bien une action attendue, donc du bleu.
+
+   Corollaire, et c'est le point important pour une console de
+   sécurité : vert, ambre et rouge restent réservés aux états. Un
+   accent ambre — pourtant la couleur d'usine par excellence, celle
+   des gilets et des marquages — mettrait chaque bouton en
+   concurrence visuelle avec les alertes, et une alerte qui ne se
+   distingue plus du décor n'alerte plus personne.
+
+   Contrastes vérifiés WCAG AA sur --color-surface :
+   text 14.8:1 · text-muted 7.9:1 · text-dim 4.5:1 · accent 6.0:1
+   success 7.0:1 · warning 8.0:1 · danger 4.8:1 · ai 6.1:1
+   Chaque teinte sur son fond « soft » : ≥ 4.5:1.
+------------------------------------------------------------------ */
+@theme {
+  /* Surfaces — graphite et acier */
+  --color-bg: #0e1013;
+  --color-surface: #15181d;
+  --color-surface-2: #1d2127;
+  --color-surface-3: #262b33;
+  --color-border: #2c323b; /* séparations : décoratif, aucun seuil */
+  /* Bordures de contrôles (champs, boutons secondaires) : ce sont elles
+     qui délimitent la zone cliquable, donc WCAG 1.4.11 exige 3:1 contre
+     la surface. L'ancienne valeur plafonnait à 1.9:1 — le champ était
+     deviné plus que vu. */
+  /* Calibrée contre --color-surface-2 (le fond réel des champs), pas
+     contre --color-surface : c'est la paire que l'œil compare. */
+  --color-border-strong: #6a727d;
+  --color-border-hover: #868f9b;
+
+  /* Texte */
+  --color-text: #e7eaee;
+  --color-text-muted: #a5adb9;
+  --color-text-dim: #79818e;
+
+  /* Accent — bleu de signalisation (action obligatoire).
+     Deux teintes, parce qu'un accent a deux métiers opposés sur fond
+     sombre : en TEXTE il doit être clair pour se détacher, en APLAT il
+     doit être profond pour ne pas éblouir. Une seule valeur oblige à
+     sacrifier l'un des deux — c'est ce qui donne ces gros boutons
+     pâles qu'on voit partout. */
+  --color-accent: #5f9ad9; /* texte, traits, icônes */
+  --color-accent-hover: #7db0e6;
+  --color-accent-strong: #2f6ba8; /* aplats : boutons, barres */
+  --color-accent-strong-hover: #3777b8;
+  --color-accent-soft: #12202f; /* fonds d'étiquette */
+
+  /* Sémantique — désaturée pour tenir sur du graphite sans vibrer */
+  --color-success: #3fb950;
+  --color-success-soft: #12301c;
+  --color-warning: #e0a230;
+  --color-warning-soft: #33260a;
+  /* Même dédoublement que l'accent : le rouge de texte doit être clair
+     pour tenir sur son fond d'étiquette, le rouge d'aplat profond pour
+     porter du blanc. Une seule valeur échouait aux deux (4.2:1 sur
+     l'étiquette, 3.7:1 sous le blanc du bouton). */
+  --color-danger: #f2726a;
+  --color-danger-strong: #a8322b;
+  --color-danger-strong-hover: #bd3a32;
+  --color-danger-soft: #33100e;
+  --color-ai: #9d8ec9;
+  --color-ai-soft: #24203a;
+
+  /* Typographie */
+  --font-sans:
+    'Fira Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Fira Code', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Rayons & ombres — échelle d'élévation unique.
+     Le liseré clair en incrustation imite l'arête éclairée d'une
+     tôle pliée : c'est ce qui distingue une surface sombre modelée
+     d'un simple aplat. */
+  --radius-card: 0.75rem;
+  --shadow-raised:
+    0 1px 2px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.03);
+  --shadow-overlay: 0 16px 48px -12px rgb(0 0 0 / 0.75);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Chiffres tabulaires partout où des données sont alignées :
+     évite le décalage de colonnes quand les valeurs changent. */
+  table,
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.015em;
+    font-weight: 600;
+  }
+
+  /* Anneau de focus visible et homogène (jamais supprimé). */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: var(--color-accent-soft);
+    color: var(--color-text);
+  }
+
+  /* Barres de défilement discrètes, cohérentes avec le thème. */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border-strong);
+    border-radius: 6px;
+    border: 2px solid var(--color-bg);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-hover);
+  }
+}
+
+@layer utilities {
+  /* Fond quadrillé discret : évoque la grille d'un plan d'usine. */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgb(63 70 80 / 0.3) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(63 70 80 / 0.3) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  /* Bande de marquage au sol — hachures de sécurité, réservées aux
+     zones critiques. Décoratif, donc masqué aux lecteurs d'écran par
+     l'élément qui la porte. */
+  .bandeau-securite {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      var(--color-warning) 0 8px,
+      transparent 8px 16px
+    );
+    opacity: 0.5;
+  }
+
+  .animate-pulse-dot {
+    animation: pulse-dot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-slide-in {
+    animation: slide-in 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .animate-fade-in {
+    animation: fade-in 180ms ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scale-in 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Respect de la préférence système : aucune animation superflue. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "genere_le": "2026-07-20T00:43:24.373696+00:00",
+  "nb_employes": 25,
+  "nb_jours_calendaires": 90,
+  "labels": {
+    "accesjournal": [
+      {
+        "id_acces": 28,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 96,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 97,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 250,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 273,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 274,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 337,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 448,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 449,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 472,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 515,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 519,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 543,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 544,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 589,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 590,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 591,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 592,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 655,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 678,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 679,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 680,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 681,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 722,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 723,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 745,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 767,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 768,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 791,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 792,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 815,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 816,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 934,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1008,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1009,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1010,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1011,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1033,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1078,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1102,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1103,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1148,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1149,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1198,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1199,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1270,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1343,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1344,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1410,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1437,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1481,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1482,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1483,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1484,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1508,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1509,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1623,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1624,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1692,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1693,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1715,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1716,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1739,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1740,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1763,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1764,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1765,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1766,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1787,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1808,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1809,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1832,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1855,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1856,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1857,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1858,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1901,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 1948,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1949,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1950,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 1951,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2056,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2057,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2078,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2079,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2146,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2147,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2172,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2173,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2240,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2285,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2286,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2347,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2348,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2349,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2350,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2387,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2388,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2456,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2457,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2682,
+        "type_anomalie": "zone_interdite"
+      },
+      {
+        "id_acces": 2708,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2709,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2798,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2799,
+        "type_anomalie": "horaire_inhabituel"
+      },
+      {
+        "id_acces": 2914,
+        "type_anomalie": "zone_interdite"
+      }
+    ],
+    "transaction": [
+      {
+        "id_transaction": 21,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 128,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 129,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 149,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 179,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 188,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 196,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 200,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 217,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 260,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 261,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 279,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 287,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 294,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 305,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 321,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 323,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 380,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 397,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 407,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 443,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 455,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 488,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 492,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 539,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 552,
+        "type_anomalie": "montant_extreme"
+      },
+      {
+        "id_transaction": 560,
+        "type_anomalie": "montant_extreme"
+      }
+    ]
+  }
+}
